@@ -2,6 +2,15 @@
 
 A virtualized SOC/SIEM lab built with Wazuh to practice log collection, detection, file integrity monitoring, and configuration assessment.
 
+## Skills Demonstrated
+
+- Deploying a single-node Wazuh stack with Docker and enrolling a Linux agent
+- Investigating authentication alerts and mapping them to MITRE ATT&CK
+- Troubleshooting file integrity monitoring (scheduled scan versus real-time)
+- Reviewing SCA results and vulnerability detection limitations
+
+![FIM events detected in real time](images/05-fim-events.png)
+
 ## Lab Architecture
 
 | System | Role | Operating System | IP Address |
